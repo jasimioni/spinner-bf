@@ -82,6 +82,7 @@ int main(int argc, char **argv)
 		.rx_only = 0,
 		.hw_offload = 0,
 		.stats_timer = 100000,
+		.cluster_distance = 50000,
 		.age_thread = false,
 		.is_hairpin = false,
 	};

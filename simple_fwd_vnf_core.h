@@ -37,6 +37,7 @@ struct simple_fwd_config {
 			     packets */
 	uint16_t hw_offload;  /* Whether or not HW steering is used */
 	uint64_t stats_timer; /* The time between periodic stats prints */
+	uint32_t cluster_distance; /* Distance threshold for assigning flows to existing clusters */
 	bool is_hairpin;      /* Number of hairpin queues */
 	bool age_thread;      /* Whther or not to use a dedicated thread to handle aged flows */
 };
