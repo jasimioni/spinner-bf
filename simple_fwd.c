@@ -904,6 +904,7 @@ static int simple_fwd_add_control_pipe_entries(struct simple_fwd_port_cfg *port_
 
 	priority = 1;
 	fwd.type = DOCA_FLOW_FWD_PIPE;
+	// This is where we made all the traffic go to the software processor
 	// fwd.next_pipe = simple_fwd_ins->pipe_hairpin[port_cfg->port_id];
 	fwd.next_pipe = simple_fwd_ins->pipe_rss[port_cfg->port_id];
 
